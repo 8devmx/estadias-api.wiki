@@ -78,3 +78,30 @@ Payload:
 ```
 DELETE: http://localhost:8000/landings/14
 ```
+#### Response:
+```
+{
+    "data": "landing with id 14 deleted successfully"
+}
+```
+
+**[PUT] `/landings`**
+```
+PUT: http://localhost:8000/landings/2
+```
+
+#### Response 201:
+```
+{
+    "data": "Updated successfully",
+    "landing": {
+        "id": 2,
+        "hero": "Bienvenido a nuestra empresa. Descubre nuestros servicios líderes en la industria.",
+        "services": "Consultoría, Desarrollo de Software, Soporte Técnico",
+        "packages": "Básico, Premium, Enterprise",
+        "company_id": "3",
+        "created_at": "2024-06-24T01:23:43.000000Z",
+        "updated_at": "2024-06-25T22:51:11.000000Z"
+    }
+}
+```
