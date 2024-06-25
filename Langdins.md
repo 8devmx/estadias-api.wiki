@@ -7,7 +7,6 @@
 #### Response 200
 
 ```
-[GET]/landings
 {
     "Landings": [
         {
