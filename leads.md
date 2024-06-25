@@ -117,7 +117,9 @@ Payload:
 }
 ```
 **Advertencia:**
-no he cambiado thone por phone en el metodo PUT
+<span style="color: red;">
+   no he cambiado thone por phone en el metodo PUT
+</span>
 
 #### Response 200
 
