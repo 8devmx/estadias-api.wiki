@@ -1,8 +1,8 @@
 [/Home](Home)
 
-### API Langdins
+### API landings
 
-**[GET] `/Langdins`**
+**[GET] `/landings`**
 
 #### Response 200
 
