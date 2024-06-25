@@ -6,5 +6,5 @@ Welcome to the estadias-api wiki!
 Esta API se genera para el proyecto de estadías de la Universidad UNID. Los endpoints disponibles son:
 
 1. /users 
-2. /leads [/leads](leads)
-3. /errores
+2. [/leads](leads)
+3. [/errores](errores)
