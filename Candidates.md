@@ -1,3 +1,5 @@
+[/Home](Home)
+
 
 Descripción Esta API se genera para el proyecto de estadías de la Universidad UNID. Los endpoints disponibles son:
 
